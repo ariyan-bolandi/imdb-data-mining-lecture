@@ -36,7 +36,7 @@ To export the deck: `Ctrl+P` → *Save as PDF*. The print stylesheet hides all U
 ## Presenters
 [@BenyaminKeshavarz](https://github.com/BenyaminKeshavarz)  بنیامین کشاورز 
 
-[@CipherChaos](https://github.com/CipherChaos) آرین بلندی
+[@ariyan-bolandi](https://github.com/ariyan-bolandi) آرین بلندی
 
 
 ملیکا قصاب نژاد
